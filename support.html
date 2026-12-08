@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート | Remo Seed</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<a class="back-link" href="index.html">&larr; トップに戻る</a>
+
+<h1>サポート</h1>
+<p class="meta">English: <a href="support-en.html">Support</a></p>
+
+<p>Remo Seed は、パソコンで動いている qBittorrent / Transmission を iPhone から操作するリモコンアプリです。ダウンロードそのものはパソコンで行われ、iPhone にはファイルを保存しません。</p>
+
+<h2>対応環境</h2>
+<ul>
+  <li>iPhone：iOS 17 以降</li>
+  <li>qBittorrent 5.0 以降（Web UI を有効にしたもの）</li>
+  <li>Transmission 4.0 以降（リモートアクセスを有効にしたもの）</li>
+</ul>
+
+<h2>よくある質問</h2>
+
+<h3>パソコンにつながりません</h3>
+<ol>
+  <li>パソコンの電源が入っていて、スリープしていないか確認してください。</li>
+  <li>qBittorrent の「Web UI」、または Transmission の「リモートアクセス」が有効か確認してください。</li>
+  <li>iPhone がパソコンと同じ Wi-Fi につながっているか確認してください。</li>
+  <li>iPhone の「設定」＞「プライバシーとセキュリティ」＞「ローカルネットワーク」で Remo Seed がオンになっているか確認してください。</li>
+  <li>Windows のファイアウォールで、qBittorrent のプライベートネットワークへのアクセスが許可されているか確認してください。</li>
+</ol>
+<p>エラー画面には原因の候補が表示されます。表示された内容もあわせてご確認ください。</p>
+
+<h3>外出先から使いたい</h3>
+<p>Tailscale などの VPN を使うと、ポートを開けずに外出先から接続できます。iPhone とパソコンの両方に Tailscale を入れて同じアカウントでログインし、パソコンの Tailscale のアドレス（100.x.y.z や ….ts.net）をサーバー設定の「外出先のアドレス」に登録してください。自宅と外出先は自動で切り替わります。</p>
+
+<h3>設定の入力が面倒です</h3>
+<p>パソコンのブラウザで <a href="setup/">QR コード設定ページ</a> を開いて入力すると、QR コードが表示されます。アプリのサーバー追加画面で読み取るだけで設定できます。このページは入力内容をどこにも送信しません。</p>
+
+<h3>ダウンロードしたファイルを iPhone で見たい</h3>
+<p>「iPhone に送る」を設定すると、完了したファイルをパソコンのクラウド同期フォルダ（pCloud、OneDrive、iCloud Drive、Dropbox、Google Drive など）へ自動で移動できます。クラウドへのアップロードはクラウドのアプリが行い、iPhone ではクラウドのアプリまたは「ファイル」アプリで開けます。</p>
+
+<h3>アップロードを止めたい</h3>
+<p>設定の「アップロード最小モード」で、アップロード速度を最小（1 KiB/s）に制限し、完了したダウンロードを自動で停止できます。仕組み上、ダウンロード中のアップロードを完全にゼロにすることはできません。</p>
+
+<h3>無料体験と購入について</h3>
+<ul>
+  <li>14日間、すべての機能を無料でお試しいただけます（0円のアプリ内課金として Apple アカウントに記録されます）。</li>
+  <li>体験終了後も、ダウンロード一覧の閲覧はできます。追加・一時停止・削除などの操作には買い切り購入が必要です。</li>
+  <li>機種変更や再インストールのときは、設定の「購入を復元」をお試しください。</li>
+  <li>返金は Apple が受け付けています：<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a></li>
+</ul>
+
+<h3>ご利用にあたって</h3>
+<p>本アプリはパソコンのアプリを操作するためのリモコンであり、コンテンツの検索・提供は行いません。ダウンロードするコンテンツは、著作権法などの法令に従ってご利用ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>上記で解決しない場合は、メールでお問い合わせください。返信は日本語または英語になります。</p>
+<p><a href="mailto:miyax.follow@gmail.com?subject=Remo%20Seed">miyax.follow@gmail.com</a></p>
+<p>可能であれば、iPhone の iOS バージョン、パソコンのアプリ（qBittorrent / Transmission）とそのバージョン、表示されたエラーの内容をお知らせください。パスワードは送らないでください。</p>
+
+<footer>Remo Seed</footer>
+</div>
+</body>
+</html>
